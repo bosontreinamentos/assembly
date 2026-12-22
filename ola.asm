@@ -14,7 +14,7 @@ _start:
     mov     rax, 1 
     mov     rdi, 1  
     lea     rsi, [rel mensagem] 
-    mov     rdx, tamanho  s
+    mov     rdx, tamanho
     syscall
 
     ; Encerrar o programa
