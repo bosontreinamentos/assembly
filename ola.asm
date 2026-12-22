@@ -1,7 +1,7 @@
 ; Curso de Assembly x86-64
 ; Bóson Treinamentos
 ; Programa: ola.asm
-; Objetivo: Exibir uma mensagem no terminal
+; Objetivos: Testar a instalação e exibir uma mensagem no terminal
 
 section .data
     mensagem:   db  "Olá, Pessoal!", 10
